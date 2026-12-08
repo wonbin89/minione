@@ -189,6 +189,11 @@
     border-top: 1px solid var(--hairline);
   }
   footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer .legal-links { display: flex; gap: 20px; }
+  footer .legal-links a { color: var(--ink-2); }
+  @media (hover: hover) {
+    footer .legal-links a:hover { color: var(--ink); }
+  }
 
   /* ---------- Entrance: stagger 100ms ---------- */
   @keyframes rise {
@@ -328,6 +333,7 @@
 <footer>
   <div class="wrap">
     <span>© 2026 MINI ONE</span>
+    <span class="legal-links"><a href="terms.html">服务条款</a><a href="privacy.html">隐私政策</a><a href="refund.html">退款政策</a></span>
     <span>minione.loc.cc</span>
   </div>
 </footer>
