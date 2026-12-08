@@ -42,6 +42,23 @@
   }
   .nav .logo { font-size: 15px; font-weight: 700; letter-spacing: 0.14em; }
   .nav .links { display: flex; gap: 28px; }
+  .nav .nav-right { display: flex; align-items: center; gap: 20px; }
+  .lang-toggle {
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+    background: transparent;
+    border: 1px solid var(--hairline);
+    border-radius: 980px;
+    padding: 5px 12px;
+    cursor: pointer;
+    line-height: 1.2;
+    transition: color 150ms ease-out, border-color 150ms ease-out;
+  }
+  @media (hover: hover) {
+    .lang-toggle:hover { color: var(--ink); border-color: rgba(0, 0, 0, 0.24); }
+  }
   .nav .links a { font-size: 13px; color: var(--ink-2); transition: color 150ms ease-out; }
   @media (hover: hover) {
     .nav .links a:hover { color: var(--ink); }
@@ -101,6 +118,7 @@
   @media (max-width: 640px) {
     .doc { padding: 64px 22px; }
     .nav .links { gap: 18px; }
+    .nav .nav-right { gap: 12px; }
   }
   @media (prefers-reduced-motion: reduce) {
     .rise { animation: none; }
@@ -112,58 +130,62 @@
 
 <nav class="nav">
   <a class="logo" href="index.html">MINI ONE</a>
-  <div class="links">
-    <a href="index.html#services">服务</a>
-    <a href="index.html#process">流程</a>
-    <a href="index.html#contact">联系</a>
+  <div class="nav-right">
+    <div class="links">
+      <a href="index.html#services" data-i18n="nav.services">服务</a>
+      <a href="index.html#process" data-i18n="nav.process">流程</a>
+      <a href="index.html#contact" data-i18n="nav.contact">联系</a>
+    </div>
+    <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to English">EN</button>
   </div>
 </nav>
 
 <main class="doc">
-  <p class="eyebrow rise">MINI ONE · 退款政策</p>
-  <h1 class="rise">退款政策</h1>
-  <p class="updated rise">最后更新：2026 年 12 月 8 日</p>
+  <p class="eyebrow rise" data-i18n="refund.eyebrow">MINI ONE · 退款政策</p>
+  <h1 class="rise" data-i18n="refund.title">退款政策</h1>
+  <p class="updated rise" data-i18n="refund.updated">最后更新：2026 年 12 月 8 日</p>
 
-  <h2>一、定制服务的说明</h2>
-  <p>我们提供的是按客户需求定制的创意服务，包括企业宣传片、产品设计、Logo 设计、AI 图片与视频制作及全套宣传服务。定制服务按单制作，不适用实物商品的无理由退货。</p>
-  <p>费用问题以双方在合作开始前确认的报价与约定为准，相关费用处理按本政策执行。</p>
+  <h2 data-i18n="refund.s1.h">一、定制服务的说明</h2>
+  <p data-i18n="refund.s1.p1">我们提供的是按客户需求定制的创意服务，包括企业宣传片、产品设计、Logo 设计、AI 图片与视频制作及全套宣传服务。定制服务按单制作，不适用实物商品的无理由退货。</p>
+  <p data-i18n="refund.s1.p2">费用问题以双方在合作开始前确认的报价与约定为准，相关费用处理按本政策执行。</p>
 
-  <h2>二、按项目阶段协商处理</h2>
-  <p>如需取消项目或申请退款，我们按项目所处的阶段与已投入的工作量，与客户协商处理：</p>
+  <h2 data-i18n="refund.s2.h">二、按项目阶段协商处理</h2>
+  <p data-i18n="refund.s2.p1">如需取消项目或申请退款，我们按项目所处的阶段与已投入的工作量，与客户协商处理：</p>
   <ul>
-    <li>需求确认、方案确定之前：尚未投入实质制作工作的，按双方约定处理。</li>
-    <li>制作进行中：按已完成的工作量与已投入的成本结算相应费用，剩余部分按双方约定处理。</li>
-    <li>成品已交付：成品已按约定交付且符合约定标准的，一般不予退款；如成品存在与约定明显不符的质量问题，我们将优先通过修改完善予以解决。</li>
+    <li data-i18n="refund.s2.li1">需求确认、方案确定之前：尚未投入实质制作工作的，按双方约定处理。</li>
+    <li data-i18n="refund.s2.li2">制作进行中：按已完成的工作量与已投入的成本结算相应费用，剩余部分按双方约定处理。</li>
+    <li data-i18n="refund.s2.li3">成品已交付：成品已按约定交付且符合约定标准的，一般不予退款；如成品存在与约定明显不符的质量问题，我们将优先通过修改完善予以解决。</li>
   </ul>
 
-  <h2>三、定金</h2>
-  <p>为安排排期并启动制作，项目开始前可能收取定金。定金的处理方式按双方在合作开始前的约定执行，具体以当次项目的约定为准。</p>
+  <h2 data-i18n="refund.s3.h">三、定金</h2>
+  <p data-i18n="refund.s3.p1">为安排排期并启动制作，项目开始前可能收取定金。定金的处理方式按双方在合作开始前的约定执行，具体以当次项目的约定为准。</p>
 
-  <h2>四、不予退款的情形</h2>
-  <p>出现以下情形的，一般不予退款：</p>
+  <h2 data-i18n="refund.s4.h">四、不予退款的情形</h2>
+  <p data-i18n="refund.s4.p1">出现以下情形的，一般不予退款：</p>
   <ul>
-    <li>成品已按约定交付，且符合双方确认的标准与要求。</li>
-    <li>因客户提供的素材、资料存在问题，或客户中途变更需求，导致需要返工或无法按原方案交付。</li>
-    <li>客户单方面取消项目，但制作工作已经实质开展并产生了相应成本。</li>
+    <li data-i18n="refund.s4.li1">成品已按约定交付，且符合双方确认的标准与要求。</li>
+    <li data-i18n="refund.s4.li2">因客户提供的素材、资料存在问题，或客户中途变更需求，导致需要返工或无法按原方案交付。</li>
+    <li data-i18n="refund.s4.li3">客户单方面取消项目，但制作工作已经实质开展并产生了相应成本。</li>
   </ul>
 
-  <h2>五、退款方式</h2>
-  <p>经双方协商确定退款的，退款一般按原支付路径退回。具体的退款方式与处理时间由双方协商确定。</p>
+  <h2 data-i18n="refund.s5.h">五、退款方式</h2>
+  <p data-i18n="refund.s5.p1">经双方协商确定退款的，退款一般按原支付路径退回。具体的退款方式与处理时间由双方协商确定。</p>
 
-  <h2>六、如何申请</h2>
-  <p>如需申请退款或取消项目，请通过本站公布的联系方式与我们联系，并说明项目名称与具体原因，我们将在收到申请后与您沟通处理。本站联系方式即将更新，更新后可通过该方式联系我们。</p>
+  <h2 data-i18n="refund.s6.h">六、如何申请</h2>
+  <p data-i18n="refund.s6.p1">如需申请退款或取消项目，请通过本站公布的联系方式与我们联系，并说明项目名称与具体原因，我们将在收到申请后与您沟通处理。本站联系方式即将更新，更新后可通过该方式联系我们。</p>
 
-  <h2>七、政策更新</h2>
-  <p>我们可能根据服务变化更新本政策。更新后的政策将在本站公布，自公布之日起生效。继续使用我们的服务，即表示您接受更新后的政策。</p>
+  <h2 data-i18n="refund.s7.h">七、政策更新</h2>
+  <p data-i18n="refund.s7.p1">我们可能根据服务变化更新本政策。更新后的政策将在本站公布，自公布之日起生效。继续使用我们的服务，即表示您接受更新后的政策。</p>
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 MINI ONE</span>
-    <span class="legal-links"><a href="terms.html">服务条款</a><a href="privacy.html">隐私政策</a><a href="refund.html">退款政策</a></span>
+    <span class="legal-links"><a href="terms.html" data-i18n="footer.terms">服务条款</a><a href="privacy.html" data-i18n="footer.privacy">隐私政策</a><a href="refund.html" data-i18n="footer.refund">退款政策</a></span>
     <span>minione.loc.cc</span>
   </div>
 </footer>
 
+<script src="i18n.js"></script>
 </body>
 </html>

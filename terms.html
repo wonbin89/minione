@@ -42,6 +42,23 @@
   }
   .nav .logo { font-size: 15px; font-weight: 700; letter-spacing: 0.14em; }
   .nav .links { display: flex; gap: 28px; }
+  .nav .nav-right { display: flex; align-items: center; gap: 20px; }
+  .lang-toggle {
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+    background: transparent;
+    border: 1px solid var(--hairline);
+    border-radius: 980px;
+    padding: 5px 12px;
+    cursor: pointer;
+    line-height: 1.2;
+    transition: color 150ms ease-out, border-color 150ms ease-out;
+  }
+  @media (hover: hover) {
+    .lang-toggle:hover { color: var(--ink); border-color: rgba(0, 0, 0, 0.24); }
+  }
   .nav .links a { font-size: 13px; color: var(--ink-2); transition: color 150ms ease-out; }
   @media (hover: hover) {
     .nav .links a:hover { color: var(--ink); }
@@ -101,6 +118,7 @@
   @media (max-width: 640px) {
     .doc { padding: 64px 22px; }
     .nav .links { gap: 18px; }
+    .nav .nav-right { gap: 12px; }
   }
   @media (prefers-reduced-motion: reduce) {
     .rise { animation: none; }
@@ -112,64 +130,68 @@
 
 <nav class="nav">
   <a class="logo" href="index.html">MINI ONE</a>
-  <div class="links">
-    <a href="index.html#services">服务</a>
-    <a href="index.html#process">流程</a>
-    <a href="index.html#contact">联系</a>
+  <div class="nav-right">
+    <div class="links">
+      <a href="index.html#services" data-i18n="nav.services">服务</a>
+      <a href="index.html#process" data-i18n="nav.process">流程</a>
+      <a href="index.html#contact" data-i18n="nav.contact">联系</a>
+    </div>
+    <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to English">EN</button>
   </div>
 </nav>
 
 <main class="doc">
-  <p class="eyebrow rise">MINI ONE · 服务条款</p>
-  <h1 class="rise">服务条款</h1>
-  <p class="updated rise">最后更新：2026 年 12 月 8 日</p>
+  <p class="eyebrow rise" data-i18n="terms.eyebrow">MINI ONE · 服务条款</p>
+  <h1 class="rise" data-i18n="terms.title">服务条款</h1>
+  <p class="updated rise" data-i18n="terms.updated">最后更新：2026 年 12 月 8 日</p>
 
-  <h2>一、适用范围</h2>
-  <p>本条款适用于 MINI ONE 提供的定制创意服务，包括企业宣传片、产品设计、Logo 设计、AI 图片与视频制作，以及全套宣传服务。您通过本站咨询或委托我们提供服务，即表示您已阅读并同意本条款。</p>
+  <h2 data-i18n="terms.s1.h">一、适用范围</h2>
+  <p data-i18n="terms.s1.p1">本条款适用于 MINI ONE 提供的定制创意服务，包括企业宣传片、产品设计、Logo 设计、AI 图片与视频制作，以及全套宣传服务。您通过本站咨询或委托我们提供服务，即表示您已阅读并同意本条款。</p>
 
-  <h2>二、服务内容与合作流程</h2>
-  <p>合作一般按以下流程进行：需求沟通、方案与报价、制作、交付与修改。具体的服务内容、交付形式、交付时间与费用，以双方沟通确认为准。</p>
-  <p>本站展示的服务介绍仅为参考，不构成对某一项目具体交付内容的承诺。每个项目以双方最终确认的方案为准。</p>
+  <h2 data-i18n="terms.s2.h">二、服务内容与合作流程</h2>
+  <p data-i18n="terms.s2.p1">合作一般按以下流程进行：需求沟通、方案与报价、制作、交付与修改。具体的服务内容、交付形式、交付时间与费用，以双方沟通确认为准。</p>
+  <p data-i18n="terms.s2.p2">本站展示的服务介绍仅为参考，不构成对某一项目具体交付内容的承诺。每个项目以双方最终确认的方案为准。</p>
 
-  <h2>三、费用与支付</h2>
-  <p>服务费用按项目单独报价，以双方确认为准。款项按项目约定分阶段支付，具体支付方式与时间在合作开始前由双方确认。</p>
-  <p>如项目范围在制作过程中发生变更，费用相应调整，双方协商确认后继续执行。</p>
+  <h2 data-i18n="terms.s3.h">三、费用与支付</h2>
+  <p data-i18n="terms.s3.p1">服务费用按项目单独报价，以双方确认为准。款项按项目约定分阶段支付，具体支付方式与时间在合作开始前由双方确认。</p>
+  <p data-i18n="terms.s3.p2">如项目范围在制作过程中发生变更，费用相应调整，双方协商确认后继续执行。</p>
 
-  <h2>四、交付与修改</h2>
-  <p>成品按双方约定的形式交付。修改的范围与次数按项目约定执行；超出约定范围的修改，双方另行协商。</p>
-  <p>客户应在收到交付物后及时确认。如在约定时间内未提出异议，视为对当期交付内容的确认。</p>
+  <h2 data-i18n="terms.s4.h">四、交付与修改</h2>
+  <p data-i18n="terms.s4.p1">成品按双方约定的形式交付。修改的范围与次数按项目约定执行；超出约定范围的修改，双方另行协商。</p>
+  <p data-i18n="terms.s4.p2">客户应在收到交付物后及时确认。如在约定时间内未提出异议，视为对当期交付内容的确认。</p>
 
-  <h2>五、知识产权</h2>
-  <p>为项目创作的成品，其知识产权归属按双方约定执行。未作约定时，成品的著作权归 MINI ONE 所有，客户获得在约定范围内的使用权。</p>
-  <p>客户提供的文字、图片、商标及其他素材，其合法性与权利归属由客户负责，客户应保证该等素材不侵犯任何第三方的合法权益。</p>
+  <h2 data-i18n="terms.s5.h">五、知识产权</h2>
+  <p data-i18n="terms.s5.p1">为项目创作的成品，其知识产权归属按双方约定执行。未作约定时，成品的著作权归 MINI ONE 所有，客户获得在约定范围内的使用权。</p>
+  <p data-i18n="terms.s5.p2">客户提供的文字、图片、商标及其他素材，其合法性与权利归属由客户负责，客户应保证该等素材不侵犯任何第三方的合法权益。</p>
 
-  <h2>六、客户责任</h2>
+  <h2 data-i18n="terms.s6.h">六、客户责任</h2>
   <ul>
-    <li>提供真实、准确、合法的项目资料与素材，并及时配合确认。</li>
-    <li>不得将我们的服务用于任何违法违规用途。</li>
-    <li>不得冒用 MINI ONE 的名义对外开展业务或作出承诺。</li>
+    <li data-i18n="terms.s6.li1">提供真实、准确、合法的项目资料与素材，并及时配合确认。</li>
+    <li data-i18n="terms.s6.li2">不得将我们的服务用于任何违法违规用途。</li>
+    <li data-i18n="terms.s6.li3">不得冒用 MINI ONE 的名义对外开展业务或作出承诺。</li>
   </ul>
 
-  <h2>七、取消与终止</h2>
-  <p>合作开始后，任一方如需取消或终止项目，应及时与对方沟通协商。已完成的工作按实际进度与双方约定结算，具体处理方式以双方协商结果为准。</p>
+  <h2 data-i18n="terms.s7.h">七、取消与终止</h2>
+  <p data-i18n="terms.s7.p1">合作开始后，任一方如需取消或终止项目，应及时与对方沟通协商。已完成的工作按实际进度与双方约定结算，具体处理方式以双方协商结果为准。</p>
 
-  <h2>八、责任限制</h2>
-  <p>因不可抗力、第三方服务中断、客户提供的资料或素材存在问题等非 MINI ONE 原因导致的延误或损失，MINI ONE 不承担相应责任。MINI ONE 对任一项目的责任，以该项目已收取的服务费用为限。</p>
+  <h2 data-i18n="terms.s8.h">八、责任限制</h2>
+  <p data-i18n="terms.s8.p1">因不可抗力、第三方服务中断、客户提供的资料或素材存在问题等非 MINI ONE 原因导致的延误或损失，MINI ONE 不承担相应责任。MINI ONE 对任一项目的责任，以该项目已收取的服务费用为限。</p>
 
-  <h2>九、适用法律与争议解决</h2>
-  <p>本条款的订立、履行与解释适用相关法律法规。因本条款或服务产生的争议，双方应首先友好协商解决；协商不成的，按相关法律法规处理。</p>
+  <h2 data-i18n="terms.s9.h">九、适用法律与争议解决</h2>
+  <p data-i18n="terms.s9.p1">本条款的订立、履行与解释适用相关法律法规。因本条款或服务产生的争议，双方应首先友好协商解决；协商不成的，按相关法律法规处理。</p>
 
-  <h2>十、条款更新</h2>
-  <p>我们可能根据服务变化更新本条款。更新后的条款将在本站公布，自公布之日起生效。继续使用我们的服务，即表示您接受更新后的条款。</p>
+  <h2 data-i18n="terms.s10.h">十、条款更新</h2>
+  <p data-i18n="terms.s10.p1">我们可能根据服务变化更新本条款。更新后的条款将在本站公布，自公布之日起生效。继续使用我们的服务，即表示您接受更新后的条款。</p>
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 MINI ONE</span>
-    <span class="legal-links"><a href="terms.html">服务条款</a><a href="privacy.html">隐私政策</a><a href="refund.html">退款政策</a></span>
+    <span class="legal-links"><a href="terms.html" data-i18n="footer.terms">服务条款</a><a href="privacy.html" data-i18n="footer.privacy">隐私政策</a><a href="refund.html" data-i18n="footer.refund">退款政策</a></span>
     <span>minione.loc.cc</span>
   </div>
 </footer>
 
+<script src="i18n.js"></script>
 </body>
 </html>
