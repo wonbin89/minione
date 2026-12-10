@@ -177,7 +177,7 @@
       "privacy.s5.h": "五、信息的安全",
       "privacy.s5.p1": "我们采取合理的技术与管理措施保护您的个人信息，防止未经授权的访问、泄露或篡改。但请您理解，互联网传输无法保证绝对安全，如发现信息可能泄露，请及时通过本站公布的联系方式告知我们。",
       "privacy.s6.h": "六、您的权利",
-      "privacy.s6.p1": "您有权查阅、更正或删除我们持有的您的个人信息。如需行使上述权利，请通过本站公布的联系方式与我们联系，我们将在合理时间内予以处理。联系邮箱：minxx@muse.ai。",
+      "privacy.s6.p1": "您有权查阅、更正或删除我们持有的您的个人信息。如需行使上述权利，请通过本站公布的联系方式与我们联系，我们将在合理时间内予以处理。联系邮箱：Minixx@mues.ai。",
       "privacy.s7.h": "七、未成年人",
       "privacy.s7.p1": "我们的服务主要面向成年人。未成年人使用本站或委托服务，请在监护人的陪同与指导下进行。",
       "privacy.s8.h": "八、政策更新",
@@ -203,7 +203,7 @@
       "refund.s5.h": "五、退款方式",
       "refund.s5.p1": "经双方协商确定退款的，退款一般按原支付路径退回。具体的退款方式与处理时间由双方协商确定。",
       "refund.s6.h": "六、如何申请",
-      "refund.s6.p1": "如需申请退款或取消项目，请通过本站公布的联系方式与我们联系，并说明项目名称与具体原因，我们将在收到申请后与您沟通处理。联系邮箱：minxx@muse.ai。",
+      "refund.s6.p1": "如需申请退款或取消项目，请通过本站公布的联系方式与我们联系，并说明项目名称与具体原因，我们将在收到申请后与您沟通处理。联系邮箱：Minixx@mues.ai。",
       "refund.s7.h": "七、政策更新",
       "refund.s7.p1": "我们可能根据服务变化更新本政策。更新后的政策将在本站公布，自公布之日起生效。继续使用我们的服务，即表示您接受更新后的政策。"
     },
@@ -375,7 +375,7 @@
       "privacy.s5.h": "5. Information Security",
       "privacy.s5.p1": "We take reasonable technical and management measures to protect your personal information against unauthorised access, disclosure or alteration. Please understand, however, that internet transmission cannot be guaranteed completely secure. If you suspect your information may have been exposed, please let us know promptly through the contact details published on this website.",
       "privacy.s6.h": "6. Your Rights",
-      "privacy.s6.p1": "You have the right to access, correct or delete the personal information we hold about you. To exercise these rights, please contact us through the contact details published on this website and we will handle your request within a reasonable time. You can reach us at minxx@muse.ai.",
+      "privacy.s6.p1": "You have the right to access, correct or delete the personal information we hold about you. To exercise these rights, please contact us through the contact details published on this website and we will handle your request within a reasonable time. You can reach us at Minixx@mues.ai.",
       "privacy.s7.h": "7. Minors",
       "privacy.s7.p1": "Our services are primarily intended for adults. Minors using this website or engaging our services should do so with the accompaniment and guidance of a guardian.",
       "privacy.s8.h": "8. Updates to this Policy",
@@ -401,7 +401,7 @@
       "refund.s5.h": "5. How Refunds Are Made",
       "refund.s5.p1": "Where a refund is agreed after discussion between both parties, it will generally be returned via the original payment method. The specific refund method and timeframe are as agreed by both parties.",
       "refund.s6.h": "6. How to Apply",
-      "refund.s6.p1": "To request a refund or cancel a project, please contact us through the contact details published on this website, stating the project name and the reason. We will discuss it with you after receiving your application. You can reach us at minxx@muse.ai.",
+      "refund.s6.p1": "To request a refund or cancel a project, please contact us through the contact details published on this website, stating the project name and the reason. We will discuss it with you after receiving your application. You can reach us at Minixx@mues.ai.",
       "refund.s7.h": "7. Updates to this Policy",
       "refund.s7.p1": "We may update this Policy as our services change. The updated Policy will be published on this website and take effect from the date of publication. Continued use of our services means you accept the updated Policy."
     }
