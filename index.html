@@ -220,6 +220,14 @@
   .step h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; color: #fff; }
   .step p { font-size: 14px; line-height: 1.6; color: #a1a1a6; }
 
+  /* ---------- Custom brief ---------- */
+  .custom .section-sub { margin-bottom: 20px; }
+  .custom .brief { max-width: 600px; margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: var(--ink-2); }
+  .custom .brief p { margin: 0 0 8px; color: var(--ink); font-weight: 600; }
+  .custom .brief ul { margin: 0; padding-left: 20px; }
+  .custom .brief li { margin-bottom: 4px; }
+  .custom .brief li strong { color: var(--ink); }
+
   /* ---------- Contact ---------- */
   .contact { background: var(--bg-soft); text-align: center; }
   .contact .section-sub { margin-left: auto; margin-right: auto; }
@@ -395,9 +403,17 @@
 <section class="custom" id="custom">
   <div class="wrap">
     <h2 data-i18n="custom.h2">定制服务</h2>
-    <p class="section-sub" data-i18n="custom.sub">接少量定制：图片设计、短视频制作。图片一般 ¥10–50 一张，20 秒以内的视频 ¥100–200 一条，具体看需求复杂程度和数量。先发需求过来聊聊，合适再做。</p>
+    <p class="section-sub" data-i18n="custom.sub">接少量定制：图片设计、短视频制作。图片一般 ¥10–50 一张，20 秒以内的视频 ¥100–200 一条，具体看需求复杂程度和数量。支持 ¥10 小单先试做，满意再继续。先发需求过来聊聊，合适再做。</p>
+    <div class="brief">
+      <p data-i18n="custom.briefTitle">发需求时写清这三样，回复更快：</p>
+      <ul>
+        <li data-i18n-html="custom.brief1"><strong>做什么：</strong>图片还是视频，要几张、几条</li>
+        <li data-i18n-html="custom.brief2"><strong>怎么做：</strong>想要什么效果、什么风格，有参考图请附上</li>
+        <li data-i18n-html="custom.brief3"><strong>怎么联系你：</strong>微信号或邮箱</li>
+      </ul>
+    </div>
     <div class="cta-row">
-      <a class="btn btn-primary" href="mailto:Minixx@mues.ai" data-i18n="custom.cta">预约咨询</a>
+      <a class="btn btn-primary" href="mailto:Minixx@mues.ai?subject=%E5%AE%9A%E5%88%B6%E5%92%A8%E8%AF%A2&amp;body=%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9A%EF%BC%88%E5%9B%BE%E7%89%87%E8%BF%98%E6%98%AF%E8%A7%86%E9%A2%91%EF%BC%8C%E8%A6%81%E5%87%A0%E5%BC%A0%E3%80%81%E5%87%A0%E6%9D%A1%EF%BC%89%0A%E6%80%8E%E4%B9%88%E5%81%9A%EF%BC%9A%EF%BC%88%E6%83%B3%E8%A6%81%E7%9A%84%E6%95%88%E6%9E%9C%E3%80%81%E9%A3%8E%E6%A0%BC%EF%BC%8C%E6%9C%89%E5%8F%82%E8%80%83%E5%9B%BE%E8%AF%B7%E9%99%84%E4%B8%8A%EF%BC%89%0A%E6%80%8E%E4%B9%88%E8%81%94%E7%B3%BB%E4%BD%A0%EF%BC%9A%EF%BC%88%E5%BE%AE%E4%BF%A1%E5%8F%B7%E6%88%96%E9%82%AE%E7%AE%B1%EF%BC%89" data-i18n="custom.cta">预约咨询</a>
     </div>
   </div>
 </section>
