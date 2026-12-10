@@ -262,10 +262,11 @@
   .chip:hover { color: var(--ink); border-color: rgba(255,255,255,0.32); }
   .chip.active { background: var(--ink); color: #101018; border-color: var(--ink); }
   .case-list { display: flex; flex-direction: column; }
-  .case-row { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; padding: 56px 0; border-bottom: 1px solid var(--hairline); }
+  .case-row { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; padding: 96px 0; }
   .case-row:nth-child(even) .case-media { order: 2; }
   .case-media { margin: 0; border-radius: 18px; overflow: hidden; background: var(--bg-soft); }
   .case-media img, .case-media video { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .case-row.tall .case-media img { aspect-ratio: 3 / 4; }
   .case-text .tag { display: inline-block; font-size: 13px; color: var(--ink-2); margin-bottom: 12px; }
   .case-text h3 { font-size: 28px; letter-spacing: -0.01em; margin-bottom: 14px; }
   .case-text p { font-size: 16px; line-height: 1.7; color: var(--ink-2); margin-bottom: 20px; }
@@ -274,7 +275,7 @@
   .case-text li { font-size: 15px; color: var(--ink-2); padding: 6px 0 6px 20px; position: relative; }
   .case-text li::before { content: ""; position: absolute; left: 0; top: 14px; width: 6px; height: 6px; border-radius: 50%; background: var(--blue); }
   @media (max-width: 768px) {
-    .case-row { grid-template-columns: 1fr; gap: 24px; padding: 40px 0; }
+    .case-row { grid-template-columns: 1fr; gap: 24px; padding: 64px 0; }
     .case-row:nth-child(even) .case-media { order: 0; }
     .cases-page h2 { font-size: 32px; }
     .case-text h3 { font-size: 24px; }
@@ -399,6 +400,58 @@
           <li data-i18n="case6.d1"></li>
           <li data-i18n="case6.d2"></li>
           <li data-i18n="case6.d3"></li>
+        </ul>
+      </div>
+    </article>
+    <article class="case-row tall" data-cat="product">
+      <figure class="case-media"><img src="img/case-sneakers.jpg" alt=""></figure>
+      <div class="case-text">
+        <span class="tag" data-i18n="case7.tag"></span>
+        <h3 data-i18n="case7.title"></h3>
+        <p data-i18n="case7.body"></p>
+        <h4 data-i18n="cases.delivers">交付内容</h4>
+        <ul>
+          <li data-i18n="case7.d1"></li>
+          <li data-i18n="case7.d2"></li>
+        </ul>
+      </div>
+    </article>
+    <article class="case-row tall" data-cat="film">
+      <figure class="case-media"><img src="img/case-coffee.jpg" alt=""></figure>
+      <div class="case-text">
+        <span class="tag" data-i18n="case8.tag"></span>
+        <h3 data-i18n="case8.title"></h3>
+        <p data-i18n="case8.body"></p>
+        <h4 data-i18n="cases.delivers">交付内容</h4>
+        <ul>
+          <li data-i18n="case8.d1"></li>
+          <li data-i18n="case8.d2"></li>
+        </ul>
+      </div>
+    </article>
+    <article class="case-row tall" data-cat="short">
+      <figure class="case-media"><img src="img/case-streetstyle.jpg" alt=""></figure>
+      <div class="case-text">
+        <span class="tag" data-i18n="case9.tag"></span>
+        <h3 data-i18n="case9.title"></h3>
+        <p data-i18n="case9.body"></p>
+        <h4 data-i18n="cases.delivers">交付内容</h4>
+        <ul>
+          <li data-i18n="case9.d1"></li>
+          <li data-i18n="case9.d2"></li>
+        </ul>
+      </div>
+    </article>
+    <article class="case-row tall" data-cat="ai">
+      <figure class="case-media"><img src="img/case-hanfu.jpg" alt=""></figure>
+      <div class="case-text">
+        <span class="tag" data-i18n="case10.tag"></span>
+        <h3 data-i18n="case10.title"></h3>
+        <p data-i18n="case10.body"></p>
+        <h4 data-i18n="cases.delivers">交付内容</h4>
+        <ul>
+          <li data-i18n="case10.d1"></li>
+          <li data-i18n="case10.d2"></li>
         </ul>
       </div>
     </article>

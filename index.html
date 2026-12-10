@@ -122,6 +122,27 @@
     .btn-ghost:hover { background: rgba(41, 151, 255, 0.12); }
   }
 
+  /* ---------- Showcase: one finished piece, nothing else ---------- */
+  .showcase { padding: 96px 0; text-align: center; }
+  .showcase h2 {
+    font-size: clamp(28px, 4.5vw, 40px);
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    margin-bottom: 12px;
+  }
+  .showcase .section-sub { margin-left: auto; margin-right: auto; }
+  .showcase-item { margin: 0 auto; max-width: 520px; }
+  .showcase-item video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 18px;
+    background: var(--bg-soft);
+  }
+  .showcase-item figcaption { font-size: 13px; color: var(--ink-2); margin-top: 16px; }
+
   /* ---------- Services ---------- */
   .services { background: var(--bg-soft); }
   .services h2, .process h2, .contact h2, .custom h2 {
@@ -243,6 +264,7 @@
     .grid { grid-template-columns: 1fr; }
     .card.wide { grid-column: span 1; }
     .steps { grid-template-columns: 1fr 1fr; }
+    .showcase { padding: 72px 0; }
     .nav .links { gap: 18px; }
     .nav .nav-right { gap: 12px; }
   }
@@ -282,6 +304,17 @@
     </div>
   </div>
 </header>
+
+<section class="showcase" id="showcase">
+  <div class="wrap">
+    <h2 data-i18n="showcase.h2">成品展示</h2>
+    <p class="section-sub" data-i18n="showcase.sub">不用想象，直接看效果。</p>
+    <figure class="showcase-item">
+      <video autoplay muted loop playsinline preload="metadata" poster="img/hero-portrait.jpg" src="hero-portrait.mp4"></video>
+      <figcaption data-i18n="showcase.cap1">金色人像 · 视频</figcaption>
+    </figure>
+  </div>
+</section>
 
 <section class="services" id="services">
   <div class="wrap">
